@@ -4,6 +4,7 @@
 
 import { nativeToScVal, xdr, Address, hash, StrKey } from '@stellar/stellar-sdk';
 import type { ConduitConfig, FactoryConfig, FactoryMetrics, ProtocolFeeConfig, StreamData, StreamInfo } from './types/index.js';
+import { StreamStatus, deriveStreamStatus } from './types/index.js';
 import type { WalletAdapter } from './adapters/types.js';
 import { KeypairWalletAdapter } from './adapters/keypair.js';
 import { ZERO_ADDR, DEFAULT_LIST_LIMIT, clampListLimit, clampOffset } from './constants.js';
